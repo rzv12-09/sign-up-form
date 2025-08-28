@@ -1,21 +1,49 @@
+
 html {
     overflow: hidden;
     height: 100vh;
     width: 100vw;
+    font-size: 20px;
 }
 body {
     display: flex;
     
 }
 
-
-
-body > div {
+.left-banner{
     background-image:url(photos/child-photo.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     height: 100vh;
-
-    
+    color: white;
+    flex: none;
+    width: 30vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
+
+.logo-banner {
+    background-color: #00000070;
+   
+    display: flex;
+    margin-top: 10vh;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 5px;
+    font-size: 2rem;
+}
+
+.logo-banner img {
+    height: 4rem;
+    width: auto;
+}
+
+.logo-banner + div {
+    background-color: #00000070;
+}
+
+
+
 
