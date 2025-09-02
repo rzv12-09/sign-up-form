@@ -12,13 +12,14 @@ html {
     width: 100vw;
     font-size: 20px;
 }
+
 body {
     display: flex;
-    
+
 }
 
-.left-banner{
-    background-image:url(photos/child-photo.jpg);
+.left-banner {
+    background-image: url(photos/child-photo.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     height: 100vh;
@@ -39,7 +40,7 @@ body {
     padding: 20px;
     gap: 5px;
     font-size: 2rem;
-    font-family: "Baby Kimo",sans-serif;
+    font-family: "Baby Kimo", sans-serif;
 }
 
 .logo-banner img {
@@ -52,5 +53,8 @@ body {
 }
 
 
-
-
+section {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+}
