@@ -84,10 +84,16 @@ section {
     flex-direction: column;
     gap: 20px;
     padding: 20px 30px 30px 50px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    z-index: 2;
 }
 
 .action-section {
     height: 25%;
+    padding: 20px 30px 30px 50px;
+
+    background-color: rgb(241, 241, 241);
+
 }
 
 .form-row {
@@ -118,17 +124,32 @@ input {
 
 label {
     opacity: calc(60%);
-
 }
 
 input:invalid {
     outline: none;
     border-color: red;
-    box-shadow: 0 0 1px rgba(0, 0, 255, 0.5);
+    box-shadow: 0 0 2px red;
 }
 
 input:focus {
     outline: none;
     border: 1.5px solid blue;
     box-shadow: 0 0 2px rgba(0, 0, 255, 0.5);
+}
+
+.action-section button {
+    color: white;
+    background-color:#596D48 ;
+    padding: 8px 30px;
+    font-size: 18px;
+    border: 2px solid black;
+    border-radius: 7px;
+    margin-bottom: 13px;
+}
+
+a {
+    text-decoration: none;
+    color: #596D48;
+    font-weight: bold;
 }
